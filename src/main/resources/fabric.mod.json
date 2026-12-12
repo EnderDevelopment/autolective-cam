@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "cameralock",
+  "version": "1.0.0",
+  "name": "Camera Lock",
+  "description": "Binds Mouse Button 5: selects the closest consenting player and locks your camera to the top of their bounding box for 3 seconds.",
+  "authors": ["EnderDevelopment"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "main": ["com.ender.cameralock.CameraLockMod"]
+  },
+  "mixins": ["cameralock.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~1.21.11",
+    "fabric-api": "*"
+  }
+}
